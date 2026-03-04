@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Aroma</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="hero">
+
+<h1 class="logo">☕ Cafe Aroma</h1>
+<p>Your daily dose of fresh brewed happiness</p>
+
+<nav class="nav-links">
+<a href="#menu">Menu</a>
+<a href="#specials">Specials</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<video autoplay muted loop class="hero-video">
+<source src="https://cdn.pixabay.com/video/2024/04/25/209419_large.mp4">
+</video>
+
+</header>
+
+<!-- ================= MENU ================= -->
+<section id="menu" class="section">
+<h2>🍵 Coffee Menu</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2015/05/07/13/46/cappuccino-756490_1280.jpg">
+<h3>Espresso</h3>
+<p>Strong & bold coffee</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2017/03/17/10/29/coffee-2151200_1280.jpg">
+<h3>Mocha</h3>
+<p>Chocolate coffee</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2018/01/31/09/57/coffee-3120750_1280.jpg">
+<h3>Cappuccino</h3>
+<p>Rich foam taste</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2016/11/29/02/10/caffeine-1866758_1280.jpg">
+<h3>Latte</h3>
+<p>Creamy milk blend</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+</div>
+</section>
+
+<!-- ================= SPECIALS ================= -->
+<section id="specials" class="section dark">
+<h2>✨ Today's Specials</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2017/08/07/22/57/coffee-2608864_1280.jpg">
+<h3>Hazelnut Latte</h3>
+<p>Sweet & creamy flavor</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2017/07/24/21/35/beer-2536111_1280.jpg">
+<h3>Cold Brew</h3>
+<p>Slow brewed coffee</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+<div class="card">
+<img src="https://cdn.pixabay.com/photo/2018/01/31/09/57/coffee-3120750_1280.jpg">
+<h3>Chocolate Donut</h3>
+<p>Perfect with coffee</p>
+<button class="order-btn">Order Now</button>
+</div>
+
+</div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section id="gallery" class="section">
+<h2>📸 Cafe Gallery</h2>
+
+<div class="gallery">
+<img src="https://cdn.pixabay.com/photo/2016/11/29/12/45/beverage-1869598_1280.jpg">
+<img src="https://cdn.pixabay.com/photo/2017/09/04/18/39/coffee-2714970_1280.jpg">
+<img src="https://cdn.pixabay.com/photo/2017/08/11/13/06/coffee-2630712_1280.jpg">
+<img src="https://cdn.pixabay.com/photo/2015/06/28/19/38/iced-coffee-824818_1280.jpg">
+<img src="https://cdn.pixabay.com/photo/2017/08/07/22/57/coffee-2608864_1280.jpg">
+<img src="https://cdn.pixabay.com/photo/2018/01/31/09/57/coffee-3120750_1280.jpg">
+</div>
+
+<div id="imagePopup" class="popup">
+<span id="closePopup">&times;</span>
+<img id="popupImg">
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section dark">
+
+<h2>📞 Contact Us</h2>
+
+<form id="contactForm">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+<div class="contact-info">
+<p>📍 45 Brew Street, Hyderabad</p>
+<p>📞 +91 9876512345</p>
+<p>🕒 Open Daily: 8 AM – 10 PM</p>
+</div>
+
+</section>
+
+<div id="orderModal" class="modal">
+<div class="modal-content">
+<span id="closeModal">&times;</span>
+<h2>☕ Order Coffee</h2>
+<p>Your order has been added!</p>
+<button onclick="closeOrder()">OK</button>
+</div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+<p>© 2025 Cafe Aroma | Crafted with ☕ Love</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<button id="topBtn">⬆</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
